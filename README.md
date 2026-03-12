@@ -1,0 +1,1 @@
+These scripts support reproduction of the analyses, tables, and figures from the article “Single-microbe functional gene set scoring reveals functional heterogeneity in the human gut microbiome”.
